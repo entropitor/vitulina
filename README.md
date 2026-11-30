@@ -111,6 +111,10 @@ vitulina proxy logs -f   # tail proxy logs
 
 The proxy is started automatically when you run `vitulina up`. Requests that don't match a local server are forwarded to the configured `upstream_proxy_domain`.
 
+### `vitulina --skill`
+
+Print a manual for AI agents: how to start servers in the background, find their URLs and logs, and target environments. Point your agent at it, e.g. in `CLAUDE.md`: "Dev servers run with vitulina; run `vitulina --skill` first."
+
 ## Connecting to the proxy
 
 There are two ways to route traffic through the vitulina proxy: using the PAC file for automatic routing, or manually targeting port 4000 (`VITULINA_PROXY_PORT`).
